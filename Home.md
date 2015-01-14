@@ -1,3 +1,9 @@
-Welcome to the helio-coordinate-converter wiki!
+# Welcome to the helio-coordinate-converter wiki!
 
-This page is currently used as sandbox for testing our code.
+## A sub title
+
+This page is our sandbox.
+
+    a = 1;
+    b = a + 2;
+
